@@ -1,0 +1,71 @@
+/* [project]/components/CafeInfo/CafeInfo.module.css [app-client] (css) */
+.CafeInfo-module__H4pITq__container {
+  background-color: #fff;
+  border: 1px solid #e1e4e8;
+  border-radius: 4px;
+  padding: 32px 24px;
+  box-shadow: 0 4px 12px #00000008;
+}
+
+.CafeInfo-module__H4pITq__title {
+  color: #1a1a1a;
+  margin: 0 0 16px;
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.CafeInfo-module__H4pITq__description {
+  color: #4b4b4b;
+  max-width: 600px;
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* [project]/components/VoteOptions/VoteOptions.module.css [app-client] (css) */
+.VoteOptions-module__iQdWxW__container {
+  flex-wrap: wrap;
+  gap: 8px;
+  display: flex;
+}
+
+.VoteOptions-module__iQdWxW__button {
+  color: #fff;
+  cursor: pointer;
+  background-color: #0a66c2;
+  border: 1px solid #0a66c2;
+  border-radius: 4px;
+  min-width: 120px;
+  padding: 10px 22px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: background-color .2s, border-color .2s;
+}
+
+.VoteOptions-module__iQdWxW__button:hover {
+  background-color: #004182;
+  border-color: #003060;
+}
+
+.VoteOptions-module__iQdWxW__reset {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+.VoteOptions-module__iQdWxW__reset:hover {
+  background-color: #bb2d3b;
+  border-color: #b02a37;
+}
+
+/* [project]/app/home.module.css [app-client] (css) */
+.home-module__txgM7a__app {
+  flex-direction: column;
+  gap: 32px;
+  max-width: 600px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: flex;
+}
+
+/*# sourceMappingURL=_c6492afd._.css.map*/

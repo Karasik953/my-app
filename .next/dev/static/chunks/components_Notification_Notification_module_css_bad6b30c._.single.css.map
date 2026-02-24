@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/components/Notification/Notification.module.css"],"sourcesContent":[".message {\n    margin: 0;\n    background-color: #f1f3f5;\n    color: #2d2d2d;\n    border: 1px solid #d3d6da;\n    border-radius: 4px;\n    padding: 20px 24px;\n    font-size: 16px;\n    max-width: 400px;\n    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);\n  }"],"names":[],"mappings":"AAAA"}}]
+}

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/Home.module.css"],"sourcesContent":[".app {\n    min-height: 100vh;\n    padding: 40px 20px;\n    max-width: 600px;\n    margin: 0 auto;\n    display: flex;\n    flex-direction: column;\n    gap: 32px;\n  }\n  "],"names":[],"mappings":"AAAA"}}]
+}

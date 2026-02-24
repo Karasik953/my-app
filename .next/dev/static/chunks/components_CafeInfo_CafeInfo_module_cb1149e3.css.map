@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file:///home/yarik/Projects/my-app/components/CafeInfo/CafeInfo.module.css"],"sourcesContent":[".container {\n    padding: 32px 24px;\n    background-color: #ffffff;\n    border: 1px solid #e1e4e8;\n    border-radius: 4px;\n    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);\n  }\n  \n  .title {\n    margin: 0;\n    font-size: 36px;\n    color: #1a1a1a;\n    font-weight: 600;\n    margin-bottom: 16px;\n  }\n  \n  .description {\n    margin: 0;\n    font-size: 16px;\n    color: #4b4b4b;\n    max-width: 600px;\n    line-height: 1.6;\n  }"],"names":[],"mappings":"AAAA;;;;;;;;AAQE;;;;;;;AAQA"}}]
+}
